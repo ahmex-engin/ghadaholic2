@@ -1,0 +1,38 @@
+{
+  "name": "interactive-photo-gallery-vanilla-javascript",
+  "version": "1.0.0",
+  "description": "An interactive photo gallery with real-time search and lightbox viewing, built with vanilla JavaScript. Features responsive design, keyboard navigation, and accessibility support.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "build": "node build.js",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brianwalkerdev/interactive-photo-gallery-vanilla-javascript.git"
+  },
+  "keywords": [
+    "javascript",
+    "photo-gallery",
+    "image-gallery",
+    "lightbox",
+    "responsive",
+    "vanilla-js",
+    "search",
+    "filter",
+    "web-app",
+    "frontend",
+    "portfolio",
+    "css-grid",
+    "accessibility",
+    "keyboard-navigation"
+  ],
+  "author": "Brian Walker <brianwalkerdev@users.noreply.github.com> (https://brianwalker.dev)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/brianwalkerdev/interactive-photo-gallery-vanilla-javascript/issues"
+  },
+  "homepage": "https://brianwalkerdev.github.io/interactive-photo-gallery-vanilla-javascript/",
+  "devDependencies": {}
+}

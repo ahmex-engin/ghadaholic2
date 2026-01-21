@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Interactive photo gallery with real-time search and lightbox viewing. Built with vanilla JavaScript, featuring responsive design and keyboard navigation." />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title> Our Gallery ♡ </title>
+    <audio id="bgMusic" autoplay loop>
+      <source src="music/hbd.mpeg" type="audio/mpeg">
+    </audio>
+  </head>
+  <body>
+    <header>
+      <h1 class="sr-only">Happy Birthday, My Love!</h1>
+      <div class="search-container">
+        <label for="searchInput" class="sr-only">Search memories by caption or title</label>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search memories by caption or title"
+          aria-label="Search photos by caption or title"
+        />
+      </div>
+    </header>
+    <main class="container">
+      <ul id="gallery" class="gallery">
+        <li>
+          <a
+            href="photos/01.jpg"
+            title="The first page "
+            data-caption="our first date… man, every time i looked at you, i forgot how to breathe. i couldn’t stop staring"
+            ><img src="photos/thumbnails/01.jpg" alt="Hay Bales"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/02.jpg"
+            title="The photobooth knows"
+            data-caption="I Am really sorry for losing mine wlh"
+            ><img src="photos/thumbnails/01.jpg" alt="Lake"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/03.jpg"
+            title="Is this model my wife ?!"
+            data-caption="Don’t look at me like that,I reached my melting point"
+            ><img src="photos/thumbnails/01.jpg" alt="Canyon"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/04.jpg"
+            title="Kiss me sis"
+            data-caption="we look too good, it’s unfair."
+            ><img src="photos/thumbnails/01.jpg" alt="Iceberg"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/05.jpg"
+            title="My baby, Literally,"
+            data-caption="awww, who’s my little cutie? look at those cheeks! ughhh "
+            ><img src="photos/thumbnails/01.jpg" alt="Desert"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/06.jpg"
+            title="Dablyou"
+            data-caption="W Chat"
+            ><img src="photos/thumbnails/01.jpg" alt="Fall"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/09.jpg"
+            title="Cuties "
+            data-caption="Ifreaking adore this pic man."
+            ><img
+              src="photos/thumbnails/01.jpg"
+              alt="Plantation"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/08.jpg"
+            title="Can i be your 'man' and nerver 'go'? "
+            data-caption="be the mango to my strawberry"
+            ><img src="photos/thumbnails/01.jpg" alt="Dunes"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/07.jpg"
+            title="santa i want her"
+            data-caption="My eyes have been blaessed (u can crack me whenever u want Ma'am)."
+            ><img
+              src="photos/thumbnails/02.jpg"
+              alt="Countryside Lane"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/10.jpg"
+            title="Awwwwwwwwwwwww"
+            data-caption="when's the marriage ?"
+            ><img src="photos/thumbnails/01.jpg" alt="Sunset"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/11.jpg"
+            title="Yeah… still staring"
+            data-caption="Yes it wasn't me who took this pic but i ss this so i can show ppl what an angel looks like."
+            ><img src="photos/thumbnails/01.jpg" alt="Cave"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="photos/12.jpg"
+            title="Caught staring again..."
+            data-caption="look at you… making it impossible to look away"
+            ><img src="photos/thumbnails/01.jpg" alt="Bluebells"
+          /></a>
+        </li>
+      </ul>
+    </main>
+    <script src="js/lightbox.js"></script>
+    <script src="js/search.js"></script>
+  </body>
+</html>
